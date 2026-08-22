@@ -28,12 +28,13 @@ The main objectives of this project are:
 
 ## 📊 Dataset
 
+[[The complete dataset is not included in this repository due to its large file size. The analysis notebook contains the code required to load and process the dataset.]]
 The project uses two datasets:
 
 ### Tracks Dataset
 
 The tracks dataset contains information about individual songs, including:
-[[The complete dataset is not included in this repository due to its large file size. The analysis notebook contains the code required to load and process the dataset.]]
+
 
 * Song name
 * Song ID
@@ -423,10 +424,6 @@ These recommendations are based on the patterns explored in the dataset and shou
 
 ```text
 spotify-data-analysis/
-│
-├── data/
-│   ├── tracks.csv
-│   └── artists.csv
 │
 ├── notebooks/
 │   └── spotify_data_analysis.ipynb
